@@ -7,4 +7,4 @@ The SPH interpolant contained in [``Interpolants.SPH``](https://github.com/mathi
 The MFM interpolant contained in [``Interpolants.MFM``](https://github.com/mathieu-pc/mochi/blob/main/Mochi/Interpolants.py#L113) is based on the Meshless Finite Mass method developed by [Hopkins (2015)](https://doi.org/10.1093/mnras/stv195).
 
 # Voronoi Interpolantion
-The Voronoi Interpolant contained in [``Interpolants.voronoiMesh``](https://github.com/mathieu-pc/mochi/blob/main/Mochi/Interpolants.py#L195) uses nearest neighbour assignment of non conserved quantities like density and velocity. The density of a particle is calculated by dividing its mass by the total volume of the cells it is assigned to.
+The Voronoi Interpolant contained in [``Interpolants.voronoiMesh``](https://github.com/mathieu-pc/mochi/blob/main/Mochi/Interpolants.py#L195) uses nearest neighbour assignment of non conserved quantities like density and velocity. The density of a particle is calculated by dividing its mass by the total volume of the cells it is assigned to. It should be used for moving mesh codes like AREPO [(Weinberger et al. 2019)](https://doi.org/10.3847/1538-4365/ab908c).
